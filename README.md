@@ -66,6 +66,7 @@ agrilink/
 │       │   ├── MapPage.jsx
 │       │   ├── AdminPage.jsx
 │       │   ├── ProfilePage.jsx
+│       │   ├── AddLandPage.jsx  # Landowner land addition form
 │       │   └── NotFoundPage.jsx
 │       └── components/
 │           └── common/
@@ -89,8 +90,8 @@ agrilink/
 
 ```bash
 # Clone the project
-git clone https://github.com/yourname/agrilink.git
-cd agrilink
+git clone https://github.com/ravenning/Agrilink.git
+cd Agrilink
 
 # Install backend dependencies
 npm install
@@ -240,6 +241,13 @@ GET    /api/admin/activity        Activity log
 - Browse GPS-verified farmland across all Nigerian states
 - Filter by soil type, price range, size, water access
 - Geospatial "nearby" search using MongoDB `$near`
+
+### Land Management (NEW)
+- Landowners can add newly acquired land through comprehensive form
+- GPS coordinates integration for precise location mapping
+- Detailed land characteristics (soil type, terrain, water access)
+- Dynamic feature tagging system
+- Pricing configuration with negotiable options
 
 ### Contract System
 Full lifecycle: **Requested → Approved → Active → Completed** (or Rejected / Disputed)
